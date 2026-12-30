@@ -1,0 +1,9 @@
+AI_POLICY.md
+Changes
+LICENSE
+MANIFEST
+Makefile.PL
+README.md
+alienfile
+lib/Alien/libpng.pm
+t/libpng.t
